@@ -1,0 +1,18 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #16233a;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+#app { line-height: 0; }
+canvas#game {
+  width: min(1280px, 100vw);
+  height: auto;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+  border-radius: 6px;
+  cursor: pointer;
+}
